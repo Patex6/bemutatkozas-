@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bemutatkozás</title>
+  <style>
+    body {
+      font-family: Arial;
+      background-color: #f2f2f2;
+      margin: 0;
+      padding: 0;
+    }
+
+    header {
+      background-color: #4b6cb7;
+      color: white;
+      text-align: center;
+      padding: 20px;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 10px;
+    }
+
+    main {
+      width: 80%;
+      margin: 20px auto;
+      background-color: white;
+      padding: 15px;
+      border-radius: 5px;
+    }
+
+    img {
+      display: block;
+      margin: 10px auto;
+      max-width: 250px;
+      border-radius: 5px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 15px;
+    }
+
+    th, td {
+      border: 1px solid #999;
+      padding: 8px;
+      text-align: left;
+    }
+
+    th {
+      background-color: #4b6cb7;
+      color: white;
+    }
+
+    footer {
+      background-color: #182848;
+      color: white;
+      text-align: center;
+      padding: 10px;
+      margin-top: 30px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Rövid bemutatkozás</h1>
+    <p>Üdvözöllek az oldalamon!</p>
+    <nav>
+      <a href="hobbik.html" href="#hobbik">Hobbik</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="rolam">
+      <h2>Rólam</h2>
+      <p>Tisza Patrik a nevem és a Mátészalkai Gépészeti Technikumban tanulok, informatika szakon azon belül is programozást.</p>
+      <img src="kep.jpg" alt="Kép rólam">
+    </section>
+
+    <section id="hobbik">
+      <h2>Hobbik</h2>
+      <table>
+        <tr>
+        <tr>
+          <td>1</td>
+          <td>Súlyemelés</td>
+          <td>Sokat segít az önbizalmad növelésében, és erősebb is leszel tőle természetesen.</td>
+        </tr>
+        <tr>
+          <td>2</td>
+          <td>Videó játékok</td>
+          <td>Nagyon jó időtöltés és unalomelűzés.</td>
+        </tr>
+        <tr>
+          <td>3</td>
+          <td>Kosarazás</td>
+          <td>Egy jó csapattal, vagy baráttal jó szórakozás.</td>
+        </tr>
+      </table>
+    </section>
+  </main>
+  <footer>
+    <p>© <span id="year"></span> Tisza Patrik</p>
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+
+</body>
+</html>
